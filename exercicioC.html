@@ -1,0 +1,10 @@
+<script>
+    let preco = Number(prompt("Digite o preço do produto:"));
+
+    let vista = preco - (preco * 0.10);
+    let parcela = preco / 3;
+
+    document.write("Preço: R$ " + preco.toFixed(2) + "<br>");
+    document.write("À vista com 10% de desconto: R$ " + vista.toFixed(2) + "<br>");
+    document.write("3x de: R$ " + parcela.toFixed(2));
+</script>
